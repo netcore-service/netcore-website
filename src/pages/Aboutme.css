@@ -55,6 +55,9 @@
     line-height: 35px;
 }
 
+table{
+    border-collapse: collapse;
+}
 thead th{
     border-bottom: 0.5px solid var(--first-text);
     color: var(--first-text);
