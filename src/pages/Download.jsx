@@ -32,7 +32,7 @@ function Download(){
                             </td>
                             <td className="app-name-txt">Cyplo-Tech (Pro/Agent)</td>
                             <td>
-                                <a href="https://cyplotech-website.onrender.com">Download</a>
+                                <a href="https://cyplotech-website.onrender.com" target="_blank" rel="noopener noreferrer">Download</a>
                             </td>
                         </tr>
                     </table>
