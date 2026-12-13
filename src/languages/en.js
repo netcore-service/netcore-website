@@ -36,7 +36,7 @@ const en = {
     mobilefeatureh4: "Core Focus & Features",
     mobilefeaturep: "Cross-platform and native mobile apps with smooth interfaces, offline support, and push notifications.",
     mobileusecaseh4: "Typical Use Cases",
-    mobileusecasep: "iOS and Android consumer apps, field service management, enterprise mobile tools.",
+    mobileusecasep: "Android consumer apps, field service management, enterprise mobile tools.",
 
     desktopfeatureh4: "Core Focus & Features",
     desktopfeaturep: "Tailored desktop software built to integrate directly with operating systems, local hardware, and internal workflows.",
@@ -52,7 +52,7 @@ const en = {
     techexplainh2: "Full-Stack Capability Breakdown",
 
     frontendh3: "Front-End Engineering",
-    frontendp: "We build user interfaces designed for speed, usability, and visual consistency across device sizes.",
+    frontendp: "I build user interfaces designed for speed, usability, and visual consistency across device sizes.",
     frontendli1: "Modern UI Frameworks: Clean component architecture for rapid load times and smooth rendering.",
     frontendli2: "Responsive Design: Optimized layouts across mobile, tablet, and desktop viewports.",
     frontendli3: "Performance & Accessibility: Fast page loads, SEO best practices, and standard accessibility compliance.",
@@ -64,12 +64,12 @@ const en = {
     backendli3: "Scalable Business Logic: Architecture built to expand without performance bottlenecks as user volume grows.",
 
     domainh3: "Domain, Hosting & Infrastructure Setup",
-    domainp: "We remove technical headaches by managing early deployment setup and domain routing.",
+    domainp: "I remove technical headaches by managing early deployment setup and domain routing.",
     domainli1: "Domain Configuration: DNS setup, domain linking, and SSL certificate installation for secure HTTPS access.",
     domainli2: "Deployment Pipelines: Cloud hosting configuration and seamless release automation.",
 
     lifetimeh3: "Lifetime Maintenance & Support",
-    lifetimep: "Launching your software is only step one. We keep your systems operational, secure, and compatible over time.",
+    lifetimep: "Launching your software is only step one. I keep your systems operational, secure, and compatible over time.",
     
     lifetimeli1: "Bug Resolution & Technical Troubleshooting Direct diagnostic support and patch updates whenever unexpected errors or bugs occur",
     lifetimeli2: "Security & Dependency Updates Continuous upgrades to underlying libraries and security protocols to prevent vulnerabilities",
@@ -79,16 +79,16 @@ const en = {
     /*Contact Page Contents*/
     contactme: "Contact Me",
     letbuild: "Let's Build Your Digital Future Together",
-    looking: "Looking to develop a new website, mobile app, or custom desktop software? Or need to scale and maintain your existing system? We’re here to help. Reach out to discuss your project requirements today.",
+    looking: "Looking to develop a new website, mobile app, or custom desktop softwares? Or need to scale and maintain your existing system? I am here to help. Reach out to discuss your project requirements today.",
 
     directcontact: "Direct Contacts",
     projectinquiryform: "Project Inquiry Form",
 
     /*FAQs*/
-    Q1: "How do we get started with a new project?",
-    A1: "We begin with a free initial consultation to discuss your vision, requirements, and business goals. Once we define the scope, we provide a detailed project proposal, timeline, and cost breakdown. After agreement, we kick off design and development immediately.",
+    Q1: "How do I get started with a new project?",
+    A1: "I begin with a free initial consultation to discuss your vision, requirements, and business goals. Once I define the scope, I provide a detailed project proposal, timeline, and cost breakdown. After agreement, I kick off design and development immediately.",
     Q2: "What is your typical development process?",
-    A2: "We follow an Agile development methodology:",
+    A2: "'NetCore Software Service' follow an Agile development methodology:",
         A2a1: "Discovery & Planning: Requirement gathering and scope definition.",
         A2a2: "UI/UX Design: Wireframing and interactive prototypes.",
         A2a3: "Development: Front-end and back-end engineering with regular progress demos.",
@@ -99,24 +99,24 @@ const en = {
     A3: "Timelines depend on project complexity:",
         A3a1: "Simple Websites / Landing Pages: 1 to 3 weeks",
         A3a2: "Custom Web or Mobile Apps: 4 to 12 weeks",
-        A3a3: "Complex Enterprise Desktop / Cross-Platform Systems: 3 to 6+ months. We provide exact milestone dates before starting any project.",
+        A3a3: "Complex Enterprise Desktop / Cross-Platform Systems: 3 to 6+ months. I provide exact milestone dates before starting any project.",
     Q4: "Who owns the intellectual property (IP) and source code?",
     A4: "You do. Upon final payment, 100% of the IP rights, source code, design assets, and database architecture belong strictly to your company.",
 
     /*About Me Contents*/
     AMFh2: "About Me",
     AMFh3: "Engineering Custom Digital Solutions That Drive Growth",
-    AMFp: "I are a full-service software development team specializing in modern Websites, Mobile Applications, Custom Desktop Systems, and Enterprise Software. We bridge the gap between business ideas and high-performance software through modern front-end design, secure back-end architecture, and dedicated long-term support.",
+    AMFp: "NetCore Software Service is a full-service software development team specializing in modern Websites, Mobile Applications, Custom Desktop Systems, and Enterprise Software. I bridge the gap between business ideas and high-performance software through modern front-end design, secure back-end architecture, and dedicated long-term support.",
 
     AMSh3: "What Drives Me",
-    AMSli1: "Full-Spectrum Capability: We don't just build websites—we craft cross-platform mobile apps, native desktop software for local hardware/OS needs, and complex back-end infrastructures.",
+    AMSli1: "Full-Spectrum Capability: I don't just build websites—we craft cross-platform mobile apps, native desktop software for local hardware/OS needs, and complex back-end infrastructures.",
     AMSli2: "End-to-End Ownership: From domain setup and cloud deployment to lifetime maintenance and troubleshooting, we handle the full technical lifecycle so you can focus on growing your business.",
-    AMSli3: "Built for Longevity: Technology evolves rapidly. We engineer scalable systems designed to adapt to new operating systems, browser updates, and security standards without breaking.",
+    AMSli3: "Built for Longevity: Technology evolves rapidly.'NetCore Software Service' engineer scalable systems designed to adapt to new operating systems, browser updates, and security standards without breaking.",
 
-    whyh3: "Why Work With Me?",
+    whyh3: "Why Work With 'NetCore' Software Service?",
     whyli1: "Tailored, Not Templated: Every desktop app, web tool, or mobile interface is customized around your unique business workflows.",
     whyli2: "Direct & Reliable Communication: Transparent updates, clear project timelines, and post-launch technical support whenever you need it.",
-    whyli3: "Complete IP Ownership: You retain 100% ownership of your source code, databases, and digital assets upon delivery.",
+    whyli3: "Complete IP Ownership: You can retain 100% ownership of your source code, databases, and digital assets upon delivery.",
     
 }
 
