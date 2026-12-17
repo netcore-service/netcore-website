@@ -22,7 +22,7 @@ const usePageTracking = () => {
                     os: getOS()
                 };
 
-                await fetch(`${API_URL}/traffic/tracking`, {
+                await fetch(`${API_URL}/tracking`, {
                     method: "POST",
                     headers: {
                         "Content-Type": "application/json"
