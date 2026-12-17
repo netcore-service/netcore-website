@@ -1,6 +1,14 @@
 import React from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 
+import usePageTracking from "./tracking/usePageTracking.js";
+
+//Tracking component
+const PageTracking = ()=>{
+    usePageTracking();
+    return null;
+};
+
 //Import Pages
 import Home from "./pages/Home.jsx";
 import Services from "./pages/Services.jsx";
@@ -15,6 +23,8 @@ import YourInquiry from "./pages/YourInquiry.jsx";
 function NetCoreRoute(){
     return(
         <Router>
+            <PageTracking />
+            
             <Routes>
                 <Route path="/" element={<Home />} />
                 <Route path="/services" element={<Services />} />
